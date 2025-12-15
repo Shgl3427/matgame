@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_color">#4CAF50</color>
+    <color name="app_bg">#E1F5FE</color>
+    <color name="bg_color">#FFF9C4</color>
+    <color name="black">#FF000000</color>
+    <color name="error_color">#F44336</color>
+    <color name="light_blue">#4FC3F7</color>
+    <color name="light_green">#AED581</color>
+    <color name="light_pink">#F06292</color>
+    <color name="operator_text">#3E2723</color>
+    <color name="primary_color">#FF9800</color>
+    <color name="primary_dark">#F57C00</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#3E2723</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Matematik Dünyası</string>
+    <string name="btn_check">KONTROL ET ✅</string>
+    <string name="btn_new_question">YENİ SORU 🔄</string>
+    <string name="desc_digit">Sayı %d</string>
+    <string name="desc_operator">İşlem %s</string>
+    <string name="desc_trash_bin">Çöp Kutusu</string>
+    <string name="difficulty_easy">Kolay 🐣</string>
+    <string name="difficulty_hard">Zor 🦁</string>
+    <string name="difficulty_medium">Orta 🦊</string>
+    <string name="hint_answer">Cevap...</string>
+    <string name="mode_standard">Standart</string>
+    <string name="mode_subtraction">Sadece Çıkarma</string>
+    <string name="msg_correct">Harika! Doğru 👍 +10 Puan</string>
+    <string name="msg_select_difficulty">Lütfen bir seviye seç!</string>
+    <string name="msg_wrong">Yanlış 😢 Doğru cevap: %d</string>
+    <string name="title_question_count">Soru: %d</string>
+    <string name="title_score">Skor: %d</string>
+    <style name="DraggableItemStyle">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="DropSlotStyle">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:background">@drawable/bg_panel</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/black</item>
+        
+    </style>
+    <style name="Theme.MathGame" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+</resources>

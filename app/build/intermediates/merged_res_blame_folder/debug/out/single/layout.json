@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.mathgame.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.mathgame.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\TurkmenPC\\.gradle\\daemon\\9.0-milestone-1\\com.example.mathgame.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\TurkmenPC\\.gradle\\daemon\\9.0-milestone-1\\com.example.mathgame.app-main-6:\\layout\\activity_main.xml"
+    }
+]

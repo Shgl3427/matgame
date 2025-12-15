@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Matematik Dünyası</string>
+    <string name="title_score">Skor: %d</string>
+    <string name="title_question_count">Soru: %d</string>
+    <string name="difficulty_easy">Kolay 🐣</string>
+    <string name="difficulty_medium">Orta 🦊</string>
+    <string name="difficulty_hard">Zor 🦁</string>
+    <string name="btn_check">KONTROL ET ✅</string>
+    <string name="btn_new_question">YENİ SORU 🔄</string>
+    <string name="hint_answer">Cevap...</string>
+    <string name="msg_correct">Harika! Doğru 👍 +10 Puan</string>
+    <string name="msg_wrong">Yanlış 😢 Doğru cevap: %d</string>
+    <string name="msg_select_difficulty">Lütfen bir seviye seç!</string>
+    
+    <string name="desc_operator">İşlem %s</string>
+    <string name="desc_digit">Sayı %d</string>
+    <string name="desc_trash_bin">Çöp Kutusu</string>
+    
+    <string name="mode_standard">Standart</string>
+    <string name="mode_subtraction">Sadece Çıkarma</string>
+</resources>
